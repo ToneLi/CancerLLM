@@ -161,6 +161,6 @@ class ROUGEMetric(GenerationMetric):
         return score/100.0
 
     def name(self):
-        return "ROUGE1_1_Metric"
+        return "ROUGE1_Metric"
 
 
