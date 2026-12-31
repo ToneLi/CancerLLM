@@ -149,7 +149,7 @@ class BLEUMetric(GenerationMetric):
 
 class ROUGEMetric(GenerationMetric):
     def __init__(self):
-        self.metric = Rouge1()
+        self.metric = Rouge()
 
     def compute_score(self, gold: str, predicted: str):
         # Reference: gold , Hypothesis: predicted
